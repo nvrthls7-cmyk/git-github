@@ -1,0 +1,20 @@
+these are basic git and github commands
+
+01- git add . 
+02- git add name
+03- git commit -m "message"
+04- git status
+05- git log
+06- git config --global user.name "username"
+06- git config --global user.email "email"
+07- git init
+08- git branch
+09- git branch name
+10- git remote add origin "repo-link"
+11- git push -u origin "branch-name"
+12- git remote -v
+13- git remote remove origin
+14- git checkout branch
+15- git fetch
+16 -git pull
+17- git merge
